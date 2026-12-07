@@ -209,7 +209,8 @@ the test, so nothing leaves the machine and nothing is billed.
 
 ## What has been verified
 
-Verified on 2026-12-07 on Windows 10 with LuaJIT 2.1, 123 checks:
+Verified on 2026-12-07 on Windows 10 with LuaJIT 2.1, 123 checks. The same tests also pass in
+GitHub Actions (Ubuntu, LuaJIT from apt).
 
 - Text cleanup (invalid UTF-8, control characters, brackets in several scripts), JSON
   output, Korean particles, reply splitting.
@@ -239,7 +240,6 @@ Not verified yet:
   not been tested against a model. The Korean rules were tested in the original game with
   its own NPC, not with the example NPCs here.
 - The client file (`cl_ainpc.lua`) was only checked for syntax.
-- The GitHub Actions workflow (it has not run yet).
 
 ## How this was made
 
