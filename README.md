@@ -244,10 +244,11 @@ Not verified yet:
 ## How this was made
 
 This addon comes from the NPC text chat of a private Garry's Mod gamemode. In that project
-the code was written with AI coding assistants. The author decided what it had to do and
-what it must never do (NPCs only talk, a request for money is refused in code and in the
-prompt, limits per player and per month, the key in its own file), and tried to break the
-NPCs with prompts like the ones in `ainpc_redteam`, adjusting the rules after each finding.
+the author decided what to build, and the code was written with AI coding assistants.
+During development the assistant sent red-team prompts like the ones in `ainpc_redteam`
+to two real models, and the Korean rules were adjusted after the findings (for example,
+the NPC's real lines were added to the prompt as examples, and long replies are now split
+at sentence ends). The author has not yet tried to break the NPCs by hand in the game.
 
 This public version was rewritten and generalized by Claude (Anthropic's AI model, in
 Claude Code) at the author's request: the game-specific parts were removed, the English
