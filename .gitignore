@@ -1,0 +1,14 @@
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Never commit server data, keys, logs or your own config
+data/
+key.txt
+*.key
+.env
+*.log
+lua/ainpc/config.lua

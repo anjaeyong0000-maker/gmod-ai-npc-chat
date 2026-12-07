@@ -1,0 +1,17 @@
+# Copy to garrysmod/data/ainpc/settings.txt and edit.
+# The API key does NOT go here. Put it alone on one line in garrysmod/data/ainpc/key.txt.
+#
+# provider: anthropic or openai
+provider = anthropic
+model = claude-opus-5-5
+# Optional. Anthropic: low/medium/high/xhigh/max (output_config.effort).
+# OpenAI: sent as reasoning_effort, only for reasoning models.
+effort = low
+# Prices in US dollars per 1M tokens, used for the monthly cap. Check your provider's price
+# page. Without them the addon assumes $10 in / $50 out, so the cap is reached early.
+price_in = 4
+price_out = 20
+# price_cached = 0.2
+#
+# thinking = off sends {"type":"disabled"} to Anthropic. Several current Claude models reject
+# it with an error (see README); leave it out unless your model accepts it.
